@@ -43,3 +43,11 @@ Author
 Surajit Mandal
 
 Diploma in Mechanical Engineering
+Documentation
+
+- "Technical Details" (docs/technical-details.md)
+- "Solar Battery System" (docs/solar-battery-system.md)
+- "Components List" (docs/components-list.md)
+- "Working Principle" (docs/working-principle.md)
+- "Safety and Maintenance" (docs/safety-and-maintenance.md)
+- "Limitations and Future Scope" (docs/limitations-and-future-scope.md)
